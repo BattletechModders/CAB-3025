@@ -54,6 +54,7 @@ Mauler
 Nightstar
 Wolfhound
 Crusader
+MWO Longbow
 
 Rudy Valle
 Models:

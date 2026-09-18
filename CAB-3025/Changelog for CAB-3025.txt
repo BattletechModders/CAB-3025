@@ -2,6 +2,10 @@ Changelog for CAB-3025
 
 -----------------------------------------------------
 
+2.0
+
+Added the MWO Longbow
+
 1.9
 
 Added the Ion Clint 
