@@ -2,6 +2,10 @@ Changelog for CAB-3025
 
 -----------------------------------------------------
 
+2.1
+
+Received the Excalibur, Kyudo, Mercury, Shogun, Sling, and Striker from CAB-IS-StarLeague
+
 2.0
 
 Added the MWO Longbow

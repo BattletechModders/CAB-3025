@@ -3085,7 +3085,171 @@
         { "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mwolongbow/chrprfweap_mwolongbow_rightarm_srm4_sh8.prefab", "AssetBundleName": "chrprfmech_mwolongbowbase-001" },
         { "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mwolongbow/chrprfweap_mwolongbow_rightarm_lrm5_sh8.prefab", "AssetBundleName": "chrprfmech_mwolongbowbase-001" },
         { "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mwolongbow/chrprfweap_mwolongbow_rightarm_srm6_sh8.prefab", "AssetBundleName": "chrprfmech_mwolongbowbase-001" },
-        { "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mwolongbow/chrprfweap_mwolongbow_rightarm_narc_sh8.prefab", "AssetBundleName": "chrprfmech_mwolongbowbase-001" }
+        { "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mwolongbow/chrprfweap_mwolongbow_rightarm_narc_sh8.prefab", "AssetBundleName": "chrprfmech_mwolongbowbase-001" },
+
+        { "Type": "Prefab", "Path": "assets/character/mechs/prefabs/components/excalibur/chrPrfComp_excalibur_simgame.prefab", "AssetBundleName": "chrprfmech_excaliburbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/chrprfmech_excaliburbase-001.prefab", "AssetBundleName": "chrprfmech_excaliburbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/components/excalibur/chrPrfComp_excalibur_centertorso_jumpjet.prefab", "AssetBundleName": "chrprfmech_excaliburbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/excalibur/chrprfweap_excalibur_leftarm_laser_eh1.prefab", "AssetBundleName": "chrprfmech_excaliburbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/excalibur/chrprfweap_excalibur_rightarm_ac5_bh1.prefab", "AssetBundleName": "chrprfmech_excaliburbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/excalibur/chrprfweap_excalibur_rightarm_gauss_bh1.prefab", "AssetBundleName": "chrprfmech_excaliburbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/excalibur/chrprfweap_excalibur_rightarm_ppc_eh1.prefab", "AssetBundleName": "chrprfmech_excaliburbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/excalibur/chrprfweap_excalibur_rightarm_sword_bh2.prefab", "AssetBundleName": "chrprfmech_excaliburbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/excalibur/chrprfweap_excalibur_righttorso_laser_eh1.prefab", "AssetBundleName": "chrprfmech_excaliburbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/excalibur/chrprfweap_excalibur_lefttorso_srm6_mh1.prefab", "AssetBundleName": "chrprfmech_excaliburbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/excalibur/chrprfweap_excalibur_lefttorso_lrm20_mh1.prefab", "AssetBundleName": "chrprfmech_excaliburbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/excalibur/chrprfweap_excalibur_head_laser_eh1.prefab", "AssetBundleName": "chrprfmech_excaliburbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/components/sling/chrPrfComp_sling_simgame.prefab", "AssetBundleName": "chrprfmech_slingbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/chrprfmech_slingbase-001.prefab", "AssetBundleName": "chrprfmech_slingbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/components/sling/chrPrfComp_sling_centertorso_jumpjet.prefab", "AssetBundleName": "chrprfmech_slingbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/sling/chrprfweap_sling_leftarm_laser_eh1.prefab", "AssetBundleName": "chrprfmech_slingbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/sling/chrprfweap_sling_leftarm_srm2_mh1.prefab", "AssetBundleName": "chrprfmech_slingbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/sling/chrprfweap_sling_leftarm_srm4_mh1.prefab", "AssetBundleName": "chrprfmech_slingbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/sling/chrprfweap_sling_leftarm_srm6_mh1.prefab", "AssetBundleName": "chrprfmech_slingbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/sling/chrprfweap_sling_leftarm_lrm5_mh1.prefab", "AssetBundleName": "chrprfmech_slingbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/sling/chrprfweap_sling_rightarm_laser_eh1.prefab", "AssetBundleName": "chrprfmech_slingbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/sling/chrprfweap_sling_rightarm_srm2_mh1.prefab", "AssetBundleName": "chrprfmech_slingbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/sling/chrprfweap_sling_rightarm_srm4_mh1.prefab", "AssetBundleName": "chrprfmech_slingbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/sling/chrprfweap_sling_rightarm_srm6_mh1.prefab", "AssetBundleName": "chrprfmech_slingbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/sling/chrprfweap_sling_rightarm_lrm5_mh1.prefab", "AssetBundleName": "chrprfmech_slingbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/sling/chrprfweap_sling_centertorso_laser_eh1.prefab", "AssetBundleName": "chrprfmech_slingbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/sling/chrprfweap_sling_centertorso_srm2_mh1.prefab", "AssetBundleName": "chrprfmech_slingbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/sling/chrprfweap_sling_centertorso_srm4_mh1.prefab", "AssetBundleName": "chrprfmech_slingbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/sling/chrprfweap_sling_centertorso_srm6_mh1.prefab", "AssetBundleName": "chrprfmech_slingbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/sling/chrprfweap_sling_centertorso_lrm5_mh1.prefab", "AssetBundleName": "chrprfmech_slingbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/components/shogun/chrPrfComp_shogun_simgame.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/chrprfmech_shogunbase-001.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/components/shogun/chrPrfComp_shogun_centertorso_jumpjet.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_leftarm_laser_eh2.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_leftarm_lrm5_mh1.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_leftarm_lrm10_mh1.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_leftarm_lrm15_mh1.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_leftarm_lrm20_mh1.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_lefttorso_laser_eh4.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_lefttorso_lrm5_mh3.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_lefttorso_srm2_mh2.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_lefttorso_srm4_mh2.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_lefttorso_srm6_mh2.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_lefttorso_ppc_eh1.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_rightarm_laser_eh2.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_rightarm_lrm5_mh1.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_rightarm_lrm10_mh1.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_rightarm_lrm15_mh1.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_rightarm_lrm20_mh1.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_righttorso_laser_eh4.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_righttorso_lrm5_mh3.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_righttorso_srm2_mh2.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_righttorso_srm4_mh2.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_righttorso_srm6_mh2.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_righttorso_ppc_eh1.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_centertorso_laser_eh1.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/shogun/chrprfweap_shogun_head_laser_eh1.prefab", "AssetBundleName": "chrprfmech_shogunbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/components/kyudo/chrPrfComp_kyudo_simgame.prefab", "AssetBundleName": "chrprfmech_kyudobase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/chrprfmech_kyudobase-001.prefab", "AssetBundleName": "chrprfmech_kyudobase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/components/kyudo/chrPrfComp_kyudo_centertorso_jumpjet.prefab", "AssetBundleName": "chrprfmech_kyudobase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/kyudo/chrprfweap_kyudo_rightarm_laser_eh1.prefab", "AssetBundleName": "chrprfmech_kyudobase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/kyudo/chrprfweap_kyudo_rightarm_ppc_eh1.prefab", "AssetBundleName": "chrprfmech_kyudobase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/kyudo/chrprfweap_kyudo_rightarm_ac5_bh1.prefab", "AssetBundleName": "chrprfmech_kyudobase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/kyudo/chrprfweap_kyudo_lefttorso_laser_eh1.prefab", "AssetBundleName": "chrprfmech_kyudobase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/kyudo/chrprfweap_kyudo_lefttorso_lrm5_mh1.prefab", "AssetBundleName": "chrprfmech_kyudobase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/kyudo/chrprfweap_kyudo_lefttorso_srm2_mh1.prefab", "AssetBundleName": "chrprfmech_kyudobase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/kyudo/chrprfweap_kyudo_lefttorso_ppc_eh1.prefab", "AssetBundleName": "chrprfmech_kyudobase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/kyudo/chrprfweap_kyudo_lefttorso_ac5_bh1.prefab", "AssetBundleName": "chrprfmech_kyudobase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/kyudo/chrprfweap_kyudo_righttorso_laser_eh1.prefab", "AssetBundleName": "chrprfmech_kyudobase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/kyudo/chrprfweap_kyudo_righttorso_lrm5_mh1.prefab", "AssetBundleName": "chrprfmech_kyudobase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/kyudo/chrprfweap_kyudo_righttorso_srm2_mh1.prefab", "AssetBundleName": "chrprfmech_kyudobase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/kyudo/chrprfweap_kyudo_righttorso_ppc_eh1.prefab", "AssetBundleName": "chrprfmech_kyudobase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/kyudo/chrprfweap_kyudo_righttorso_ac5_bh1.prefab", "AssetBundleName": "chrprfmech_kyudobase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/kyudo/chrprfweap_kyudo_leftarm_lrm15_mh1.prefab", "AssetBundleName": "chrprfmech_kyudobase-001" },
+
+        { "Type": "Prefab", "Path": "assets/character/mechs/prefabs/components/strikermech/chrPrfComp_strikermech_simgame.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/chrprfmech_strikermechbase-001.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/components/strikermech/chrPrfComp_strikermech_centertorso_jumpjet.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_righttorso_ac2_bh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_righttorso_ac5_bh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_righttorso_ac10_bh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_righttorso_gauss_bh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_righttorso_uac5_bh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_righttorso_laser_eh2.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_lefttorso_ac2_bh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_lefttorso_ac5_bh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_lefttorso_ac10_bh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_lefttorso_gauss_bh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_lefttorso_uac5_bh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_lefttorso_laser_eh2.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_leftarm_ac2_bh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_leftarm_ac5_bh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_leftarm_ac10_bh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_leftarm_gauss_bh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_leftarm_uac5_bh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_leftarm_laser_eh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_leftarm_ppc_eh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_centertorso_laser_eh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_centertorso_laser_eh2.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/strikermech/chrprfweap_strikermech_head_laser_eh1.prefab", "AssetBundleName": "chrprfmech_strikermechbase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/components/mercury/chrPrfComp_mercury_simgame.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/chrprfmech_mercurybase-001.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+
+        { "Type": "Prefab", "Path": "assets/character/mechs/prefabs/components/mercury/chrPrfComp_mercury_centertorso_jumpjet.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_lefttorso_laser_eh1.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_lefttorso_laser_eh2.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_lefttorso_lrm5_mh3.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_lefttorso_srm2_mh3.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_lefttorso_srm4_mh3.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_lefttorso_srm6_mh3.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_lefttorso_mg_bh3.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_righttorso_laser_eh1.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_righttorso_laser_eh2.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_righttorso_lrm5_mh3.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_righttorso_srm2_mh3.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_righttorso_srm4_mh3.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_righttorso_srm6_mh3.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_righttorso_mg_bh3.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_rightarm_laser_eh1.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_rightarm_ppc_eh1.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_rightarm_mg_bh1.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_leftarm_laser_eh1.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_leftarm_ppc_eh1.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_leftarm_mg_bh1.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_head_laser_eh1.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" },
+		{ "Type": "Prefab", "Path": "assets/character/mechs/prefabs/weapons/mercury/chrprfweap_mercury_centertorso_laser_eh1.prefab", "AssetBundleName": "chrprfmech_mercurybase-001" }
+
 	
     ]
 }

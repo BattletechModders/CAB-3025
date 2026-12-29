@@ -24,6 +24,11 @@ LtMackie
 Transient74
 Models:
 t74Mackie
+Striker (Mech)
+Sling
+Shogun
+Kyudo
+Mercury
 
 GentlePayload:
 Models:
@@ -113,3 +118,7 @@ Ion Clint
 Transient74 and LtShade
 Models:
 Firebee v2
+
+AshTree and Transient74
+Models:
+Excalibur
